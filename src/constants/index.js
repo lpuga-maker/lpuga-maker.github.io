@@ -8,6 +8,7 @@ import {
   css,
   BNP,
   BNP2,
+  Make,
   Steganography,
   DOMJudge,
   EvolutionProject,
@@ -72,13 +73,13 @@ export const experiences = [
     ],
   },
   {
-    title: "Customer management in a beauty lab",
-    company_name: "Telco",
-    icon: BNP2,
-    iconBg: "#0f2111ff",
-    date: "October 2021 - October 2023",
+    title: "Social Media Intern",
+    company_name: "Make",
+    icon: Make,
+    iconBg: "#ffffff",
+    date: "March 2026 - Ongoing",
     points: [
-      "Managing conflict situations, providing a swift and appropriate response.",
+      "Management and planning of influencer campaigns.",
     ],
   },
   
