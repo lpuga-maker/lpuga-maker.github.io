@@ -22,6 +22,7 @@ import reactjs from "./tech/reactjs.png";
 // Import company logos
 import BNP from "./company/BNP.png"
 import BNP2 from "./company/BNP2.jpg"
+import Make from "./company/Make.png"
 
 // Import common assets
 import github from "./github.png";
@@ -48,6 +49,7 @@ export {
   Warner,
   BNP,
   BNP2,
+  Make,
   menu,
   close,
   herobg,
